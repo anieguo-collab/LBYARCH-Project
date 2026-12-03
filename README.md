@@ -51,4 +51,4 @@ Release:
 ## 3. Video Demonstrations
 
 The following videos demonstrate the source code, compilation, and execution of both implementations. 
-[(link)](https://drive.google.com/file/d/1y94qAc9dq8l1eYfbZ5MCH0RjtROFUTvp/view?usp=sharing)
+[[(link)](https://drive.google.com/file/d/1y94qAc9dq8l1eYfbZ5MCH0RjtROFUTvp/view?usp=sharing)](https://drive.google.com/file/d/117_weYpmRZEbv_TduGHYH44-uvKIE0LR/view?usp=sharing)
